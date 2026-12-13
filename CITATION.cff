@@ -7,6 +7,7 @@ authors:
     given-names: Ricardo
     orcid: "https://orcid.org/0009-0006-2744-2599"
 version: "1.0.0"
+doi: "10.5281/zenodo.25159909"
 date-released: "2026-12-13"
 license: CC-BY-4.0
 repository-code: "https://github.com/rpinho/ztf-optical-flash-seti-2026"

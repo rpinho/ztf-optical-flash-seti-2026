@@ -1,5 +1,6 @@
 # Blind Clean-Room Search for Repeating Fast Optical Flashes in Public ZTF / ANTARES Alerts (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25159909.svg)](https://doi.org/10.5281/zenodo.25159909)
 [![License: MIT / CC-BY-4.0](https://img.shields.io/badge/License-MIT%20%2F%20CC--BY--4.0-blue.svg)](LICENSE)
 
 A strictly blind, pre-registered clean-room search for repeating fast optical flashes (optical-SETI laser-beacon candidates and unresolved orphan optical transients) in public Zwicky Transient Facility (ZTF) alerts served via NOIRLab ANTARES, cross-matched against Gaia DR3 and Pan-STARRS DR2.
@@ -89,6 +90,8 @@ python3 -m venv .venv
 
 ## Citation & License
 
+- **Zenodo DOI:** [10.5281/zenodo.25159909](https://doi.org/10.5281/zenodo.25159909) (Concept DOI: [10.5281/zenodo.25159908](https://doi.org/10.5281/zenodo.25159908))
+- **Citation:** Pinho, R. (2026). *Blind Clean-Room Search for Repeating Fast Optical Flashes in Public ZTF / ANTARES Alerts (2026)* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25159909
 - **Code:** MIT License
 - **Documentation, reports, and data snapshots:** CC-BY-4.0
 - See [`LICENSE`](LICENSE) and [`CITATION.cff`](CITATION.cff).

@@ -1,7 +1,7 @@
 # LAUNCH_FACTS.md — Verified Facts for Public Release & Communications
 
 - **Repository:** `https://github.com/rpinho/ztf-optical-flash-seti-2026`
-- **Zenodo DOI:** *(to be filled immediately after Zenodo publication)*
+- **Zenodo DOI:** `https://doi.org/10.5281/zenodo.25159909` (Concept DOI: `https://doi.org/10.5281/zenodo.25159908`, Record: `https://zenodo.org/record/25159909`)
 - **Date (UTC):** 2026-12-13
 - **Referee Status:** Independent blind `CLEAN_ROOM` R2 **`ACCEPT`** (`REFEREE_R2.md`). Not externally peer-reviewed.
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind `CLEAN_ROOM` refereeing performed by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not externally peer-reviewed.
