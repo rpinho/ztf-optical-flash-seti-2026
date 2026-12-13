@@ -1,0 +1,49 @@
+{
+  "assumption_1_geo_glint": {
+    "palomar_geo_dec_deg": -5.44,
+    "std_geo_glint_pass_all": false,
+    "std_geo_glint_veto_flags": [
+      "GEO_BELT_CORE"
+    ],
+    "counterexample_high_incl_glint_dec_deg": 15.0,
+    "counterexample_solar_elong_deg": 91.53,
+    "counterexample_evades_pipeline": true,
+    "random_3_epoch_subarcsec_coincidence_prob_per_deg2": 2.4068536872036238e-14
+  },
+  "assumption_2_cr_and_ghost": {
+    "random_3_cr_cluster_prob_per_ztf_quadrant": 4.7542788883034535e-15,
+    "ghost_without_gaia_veto_pass_ab": true,
+    "ghost_without_gaia_veto_pass_all": true,
+    "ghost_with_gaia_veto_pass_all": false,
+    "ghost_veto_flags": [
+      "BRIGHT_STAR_GHOST"
+    ]
+  },
+  "assumption_3_cadence_aliasing": {
+    "true_period_days": 3.7,
+    "recovered_best_period_days": 0.3651,
+    "expected_beat_alias_plus_days": 0.7855,
+    "expected_beat_alias_minus_days": 1.3652,
+    "period_power": 0.2902,
+    "detector_a_still_passes_despite_alias": true
+  },
+  "assumption_4_lunar_depth_mimicry": {
+    "constant_star_mag": 19.55,
+    "n_det": 15,
+    "n_ul": 15,
+    "n_interleaved_deep_ul": 0,
+    "delta_mag_contrast": -0.236,
+    "rejected_by_detector_a": true,
+    "pass_all": false
+  },
+  "assumption_5_tno_stationary_point": {
+    "tno_drift_arcsec_day": 0.12,
+    "measured_multiday_speed_arcsec_day": 0.12,
+    "sigma_pos_arcsec": 0.8836,
+    "rejected_by_detector_a": true,
+    "fail_reasons": [
+      "sigma_pos=0.88>0.8arcsec",
+      "multiday_speed=0.120>0.05arcsec/d"
+    ]
+  }
+}

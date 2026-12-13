@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-13T16:07:03.276267+00:00",
+  "files": {
+    "data/raw_snapshot/antares_loci.json": "37a2fa601dbb84bb0dcc5aaaa03e751d1dbcbbbe74288040a3e95debace0a02b",
+    "data/raw_snapshot/antares_alerts.json": "60e7278c5d4a7d0f0cb1dcd798d62ab31c62d99422396996833f4de0bd361e85",
+    "data/raw_snapshot/external_catalogs.json": "8e9adfec8bf924c905a85eacebfa84b0c397692b46ec03d9b8ce02abd07e1d11"
+  }
+}

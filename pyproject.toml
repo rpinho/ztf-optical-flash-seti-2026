@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alien-optical-flashes"
+version = "1.0.0"
+description = "Blind clean-room search for repeating fast optical flashes and orphan transients in public ZTF/ANTARES, Gaia DR3, and Pan-STARRS DR2 catalogs."
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "pandas>=2.2",
+    "requests>=2.31",
+    "astropy>=6.1",
+    "antares-client>=2.0",
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

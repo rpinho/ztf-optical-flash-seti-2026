@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, protocol, or dataset, please cite it as below."
+title: "Blind Clean-Room Search for Repeating Fast Optical Flashes in Public ZTF / ANTARES Alerts (2026)"
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/ztf-optical-flash-seti-2026"
+keywords:
+  - optical-seti
+  - ztf
+  - antares
+  - gaia-dr3
+  - pan-starrs
+  - fast-optical-transients
+  - technosignatures
+  - blind-analysis
+abstract: >-
+  A strictly blind, pre-registered clean-room search for repeating fast optical
+  flashes and orphan optical transients in 200 public ZTF alert loci (NOIRLab
+  ANTARES) cross-matched against Gaia DR3 and Pan-STARRS DR2. Directed by
+  Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing performed
+  by AI agents; numbers reproduced bit-for-bit from a fresh clone. Not
+  externally peer-reviewed.
